@@ -11,5 +11,5 @@ jobs:
         steps:
             - uses: actions/checkout@v4
             - run: |
-                 echo: "Branch name: ${{github.ref}}"
-                 echo: "Actor name: ${{github.actor}}"
+                 echo "Branch name: ${{github.ref}}"
+                 echo "Actor name: ${{github.actor}}"
